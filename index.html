@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RadiationGuardian AI</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body style="font-family:Arial;padding:20px;background:#f4f6f8">
+
+<h1>RadiationGuardian AI</h1>
+
+<label>Usage Hours (per day)</label><br>
+<input id="usage" type="number"><br><br>
+
+<label>Connected Devices</label><br>
+<input id="devices" type="number"><br><br>
+
+<label>Connection Type</label><br>
+<select id="connection">
+  <option value="wifi">Wi-Fi</option>
+  <option value="mobile">Mobile Data</option>
+  <option value="hotspot">Hotspot</option>
+</select><br><br>
+
+<label>Night Usage</label>
+<input id="night" type="checkbox"><br><br>
+
+<button onclick="analyze()">Analyze Exposure</button>
+
+<div id="result" style="margin-top:20px;background:white;padding:15px;border-radius:8px"></div>
+
+<h3>Daily Exposure Trend</h3>
+<canvas id="exposureChart"></canvas>
+
+<script src="app.js"></script>
+</body>
+</html>
